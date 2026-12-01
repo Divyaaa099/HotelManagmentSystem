@@ -11,7 +11,7 @@ public class Conn {
     public Conn() {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            con = DriverManager.getConnection("jdbc:mysql://localhost:3306/hotel", "root", "vyapak");
+            con = DriverManager.getConnection("jdbc:mysql://localhost:3306/hotel", "root", "YOUR_MYSQL_PASSWORD");
             stmt=con.createStatement();
             System.out.println("Connection successful");
         } catch (Exception e) {
