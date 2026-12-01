@@ -1,0 +1,7 @@
+*.class
+.vscode/
+.idea/
+bin/
+out/
+lib/mysql-connector-j-9.3.0/
+*.zip
